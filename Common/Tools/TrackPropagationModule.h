@@ -365,7 +365,7 @@ class TrackPropagationModule
           }
         } else {
           if (fillTracksCov || fillTracksDCA || fillTracksDCACov) {
-            if (track.has_collision() && collisions.size() > 0 ) {
+            if (track.has_collision() && collisions.size() > 0) {
               auto const& collision = collisions.rawIteratorAt(track.collisionId());
               mVtx.setPos({collision.posX(), collision.posY(), collision.posZ()});
               if (fillTracksCov || fillTracksDCACov) {
